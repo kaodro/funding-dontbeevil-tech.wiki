@@ -6,6 +6,7 @@ _A repository of inspirational ideas and best practices for alternative funding 
 October
 
 Tasks:
+* User interview 
 * Gather best practice ideas around alternative funding models
 * Come up with a final concept for the game of inspirations
 * Prepare the session
