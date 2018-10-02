@@ -1,3 +1,7 @@
+**_Funding don't be evil tech_**
+
+_A repository of inspirational ideas and best practices for alternative funding for tech so that (future) founders are structurally incentivized to develop ethical products._
+
 ## Milestone: Present the idea and test the game model at Mozfest
 October
 
