@@ -1,7 +1,3 @@
-Welcome to the funding-dontbeevil-tech wiki!
-
-# Roadmap
-
 ## Milestone: Present the idea and test the game model at Mozfest
 October
 
